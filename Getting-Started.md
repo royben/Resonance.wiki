@@ -1,4 +1,3 @@
-## Getting Started
 The first step is deciding about the communication and transcoding methods that we are going to use.
 For this demonstration, we are going to use JSON transcoding over TCP/IP as the means of communication between two Transporters.
 
