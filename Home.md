@@ -8,4 +8,4 @@ Below you can find a list of resources to help you get started building great co
 <br/>
 
 ## Demos
-* [Multi-Client-Server TCP Demo](https://github.com/royben/Resonance/tree/demo/source/Examples/TCP)
+* [TCP Multi-Client-Server Demo](https://github.com/royben/Resonance/tree/demo/source/Examples/TCP)
