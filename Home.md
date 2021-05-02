@@ -1,6 +1,6 @@
 # Welcome to the Resonance Wiki!
 
-Below you can find a list of resources to help you get started building great communication.
+Below you can find a list of resources to help you get started building great communication applications.
 
 ## Tutorials
 * [[Getting Started]]
