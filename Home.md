@@ -8,4 +8,5 @@ Below you can find a list of resources to help you get started building great co
 <br/>
 
 ## Demos
-* [TCP Multi-Client-Server Demo](https://github.com/royben/Resonance/tree/main/source/Examples/TCP)
+* [TCP Multi-Client-Server Demo](https://github.com/royben/Resonance/tree/dev/source/Examples/TCP)
+* [Shared Memory Simple Chat Demo](https://github.com/royben/Resonance/tree/dev/source/Examples/SharedMemory)
