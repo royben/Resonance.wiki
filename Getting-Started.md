@@ -546,7 +546,7 @@ Once the password is acquired by both participants, they can start send and rece
 
 <br/>
 
-![alt tag](https://github.com/royben/Resonance/blob/dev/visuals/Resonance_Encryption.png?raw=true)
+![alt tag](https://github.com/royben/Resonance/blob/main/visuals/Resonance_Encryption.png?raw=true)
 
 
 <br/>
@@ -654,7 +654,7 @@ The recommended way of viewing the Resonance communication logs is using  [Seq](
 The Seq logs viewer supports structured logs that fits nicely with Resonance logging implementation.<br/>
 
 Here is a screenshot of a request being traced using its `Token` property through Seq.<br/>
-![alt tag](https://github.com/royben/Resonance/blob/dev/visuals/Seq.png?raw=true)
+![alt tag](https://github.com/royben/Resonance/blob/main/visuals/Seq.png?raw=true)
 
 <br/>
 
